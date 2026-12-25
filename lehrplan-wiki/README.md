@@ -9,7 +9,7 @@ Der LehrplanPLUS für die Klassen 1 bis 4 als Ordner, mit dem ein KI-Assistent a
 1. Die Claude-App für den Computer öffnen und anmelden.
 2. **Anpassen → Plugins → Hinzufügen → Plugin hochladen** (englisch: Customize → Plugins → Add → Upload plugin) und die Datei `lehrplan-wiki.zip` auswählen. Die ZIP-Datei vorher nicht entpacken.
 3. Auf dem Computer einen eigenen Ordner anlegen, zum Beispiel „Meine Klasse“. Dort hinein kommen deine Unterlagen, und dort legt Claude fertige Dateien ab.
-4. In Claude **Cowork** öffnen, diesen Ordner auswählen und losschreiben.
+4. In Claude eine neue Unterhaltung beginnen, Zugriff auf diesen Ordner geben und losschreiben. Für den Ordnerzugriff ist ein bezahlter Claude-Zugang nötig.
 
 ### Einrichten mit einem anderen KI-Assistenten
 

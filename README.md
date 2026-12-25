@@ -14,7 +14,7 @@ Der bayerische Lehrplan für die Klassen 1 bis 4, aufbereitet für KI-Assistente
 
 Du brauchst einen KI-Assistenten, der auf deinem Computer mit Ordnern arbeiten kann.
 
-**Mit Claude:** Datei herunterladen und nicht entpacken. In der Claude-App **Anpassen → Plugins → Hinzufügen → Plugin hochladen** (englisch: Customize → Plugins → Add → Upload plugin) wählen. Dann in **Cowork** einen eigenen Ordner öffnen und losschreiben. Cowork gibt es, soweit bekannt, nur mit einem bezahlten Claude-Zugang.
+**Mit Claude:** Datei herunterladen und nicht entpacken. In der Claude-App **Anpassen → Plugins → Hinzufügen → Plugin hochladen** (englisch: Customize → Plugins → Add → Upload plugin) wählen. Danach eine neue Unterhaltung beginnen und losschreiben. Damit Claude deine Unterlagen lesen und fertige Dateien ablegen kann, gib ihm dort Zugriff auf einen eigenen Ordner auf deinem Computer. Für den Ordnerzugriff ist laut Anthropic ein bezahlter Claude-Zugang nötig.
 
 **Mit einem anderen Assistenten:** Datei entpacken, den Ordner `lehrplan-wiki` öffnen und schreiben: „Lies die README.md und hilf mir dann bei meiner Frage.“ Ausprobiert ist das bisher nur mit Claude.
 
