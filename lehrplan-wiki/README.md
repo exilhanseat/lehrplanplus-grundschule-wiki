@@ -26,7 +26,8 @@ Eigene Unterlagen und fertige Dateien gehören auch hier in einen eigenen Ordner
 - „Was müssen die Kinder am Ende der 2. Klasse beim Einmaleins können?“
 - „Plane mir vier Stunden zum Wasserkreislauf, 4. Klasse.“
 - „Hier ist meine Probe zu Wortarten. Passt sie zum Lehrplan der 3. Klasse?“
-- „Mach mir ein Übungsblatt zur schriftlichen Subtraktion, dazu eine leichtere Fassung.“
+- „Mach mir ein Arbeitsblatt zu Tieren im Wald, 3. Klasse, dazu eine leichtere Fassung.“
+- „Ich brauche eine kurze Sachgeschichte mit Lesefragen für die 2. Klasse.“
 - „Welches amtliche Material gibt es zum Thema Zeit in Mathe?“
 
 Je genauer Klasse, Thema und Zweck, desto besser das Ergebnis. Passt etwas nicht, sag es einfach: „kürzer“, „leichter“, „ohne Partnerarbeit“.

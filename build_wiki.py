@@ -74,6 +74,13 @@ def main():
         write(name, f"---\n{yaml.safe_dump(header, allow_unicode=True, sort_keys=False, width=1000)}---\n\n"
                     + LINK.sub(relink, body))
 
+    for name, (meta, body) in pages.items():
+        if meta["typ"] == "material":  # a material page also names its places itself
+            for link in LINK.findall(body):
+                path = posixpath.normpath(posixpath.join(posixpath.dirname(name), link.split("#")[0]))
+                if path in chosen:
+                    places.setdefault(name, {})[path] = None
+
     groups: dict = {}
     for name, (meta, body) in chosen.items():
         variant = f", {meta['variante']}" if meta.get("variante") else ""
@@ -95,7 +102,10 @@ def main():
                            for p in places.get(name, {}))
             line = (f"- [{meta['title'].replace('[', '(').replace(']', ')')}]({meta['quelle']}), {meta['materialart'].split(' Erläuterung_')[0]}, "
                     f"Jg. {meta['jahrgangsstufe']}" + (f"; zu {to}" if to else ""))
-            for subject in (meta["fach"] or "Fächerübergreifend").split(", "):
+            # The site names no subject for some, all English ones included: go by the pages that link to them.
+            linked = {pages[p][0]["fach"] for p in places.get(name, {}) if pages[p][0]["typ"] in ("fachlehrplan", "fachprofil")}
+            found = meta["fach"] or (linked.pop() if len(linked) == 1 else "Fächerübergreifend")
+            for subject in found.split(", "):
                 lists.setdefault(subject, []).append(line)
     for subject, entries in lists.items():
         write(f"materialien/{slug(subject)}.md", "\n".join(

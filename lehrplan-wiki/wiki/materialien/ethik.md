@@ -2,8 +2,8 @@
 
 Amtliche Aufgabenbeispiele und Erläuterungen. Der Inhalt steht nur auf der verlinkten Seite.
 
-- [Christentum und Islam im Dialog: Interreligiöser Projekttag (Handreichung)](https://www.lehrplanplus.bayern.de/serviceinformation/l304172), Ergänzendes Material, Jg. 3/4
-- [Christentum und Islam im Dialog: Interreligiöser Projekttag (Materialien zur Handreichung)](https://www.lehrplanplus.bayern.de/serviceinformation/l304174), Ergänzendes Material, Jg. 3/4
+- [Christentum und Islam im Dialog: Interreligiöser Projekttag (Handreichung)](https://www.lehrplanplus.bayern.de/serviceinformation/l304172), Ergänzendes Material, Jg. 3/4; zu [Ethik 3/4 LB 1](../jg-3-4/ethik/01-lb1-menschsein-sich-selbst-begegnen.md)
+- [Christentum und Islam im Dialog: Interreligiöser Projekttag (Materialien zur Handreichung)](https://www.lehrplanplus.bayern.de/serviceinformation/l304174), Ergänzendes Material, Jg. 3/4; zu [Ethik 3/4 LB 1](../jg-3-4/ethik/01-lb1-menschsein-sich-selbst-begegnen.md)
 - [Das bin ich](https://www.lehrplanplus.bayern.de/serviceinformation/l165822), Illustrierende Aufgabe, Jg. 1/2; zu [Ethik 1/2 LB 1](../jg-1-2/ethik/01-lb1-menschsein-sich-selbst-begegnen.md)
 - [Ein Bild erzählt viel 2015-08](https://www.lehrplanplus.bayern.de/serviceinformation/l73857), Illustrierende Aufgabe, Jg. 3/4; zu [Ethik 3/4 LB 4](../jg-3-4/ethik/04-lb4-die-moderne-welt-umwelt-und-medien.md)
 - [Eine Kiste voller Gefühle 2015-08](https://www.lehrplanplus.bayern.de/serviceinformation/l73855), Illustrierende Aufgabe, Jg. 3/4; zu [Ethik 3/4 LB 1](../jg-3-4/ethik/01-lb1-menschsein-sich-selbst-begegnen.md)
@@ -51,4 +51,4 @@ Amtliche Aufgabenbeispiele und Erläuterungen. Der Inhalt steht nur auf der verl
 - [Was mich wütend macht](https://www.lehrplanplus.bayern.de/serviceinformation/l326431), Illustrierende Aufgabe, Jg. 1/2; zu [Ethik 1/2 LB 1](../jg-1-2/ethik/01-lb1-menschsein-sich-selbst-begegnen.md)
 - [Wie kann Leo einschlafen?](https://www.lehrplanplus.bayern.de/serviceinformation/l326436), Illustrierende Aufgabe, Jg. 1/2; zu [Ethik 1/2 LB 3](../jg-1-2/ethik/03-lb3-religion-und-kultur-dem-leben-begegnen.md)
 - [Wunschmaschine](https://www.lehrplanplus.bayern.de/serviceinformation/l213506), Illustrierende Aufgabe, Jg. 1/2; zu [Ethik 1/2 LB 1](../jg-1-2/ethik/01-lb1-menschsein-sich-selbst-begegnen.md)
-- [Ärger in der Sockenschublade](https://www.lehrplanplus.bayern.de/serviceinformation/l326417), Illustrierende Aufgabe, Jg. 1/2; zu [Ethik 1/2 LB 2](../jg-1-2/ethik/02-lb2-zusammenleben-dem-anderen-begegnen.md)
+- [Ärger in der Sockenschublade](https://www.lehrplanplus.bayern.de/serviceinformation/l326417), Illustrierende Aufgabe, Jg. 1/2; zu [Ethik 1/2 LB 2](../jg-1-2/ethik/02-lb2-zusammenleben-dem-anderen-begegnen.md), [Ethik 1/2 LB 1](../jg-1-2/ethik/01-lb1-menschsein-sich-selbst-begegnen.md)

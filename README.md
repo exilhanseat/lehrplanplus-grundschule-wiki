@@ -8,7 +8,7 @@ Der bayerische Lehrplan für die Klassen 1 bis 4, aufbereitet für KI-Assistente
 
 - **Nachschlagen:** „Was müssen die Kinder am Ende der 2. Klasse beim Einmaleins können?“
 - **Unterricht planen:** „Plane mir vier Stunden zum Wasserkreislauf, 4. Klasse.“
-- **Arbeitsblätter vorbereiten:** „Mach mir ein Übungsblatt zur schriftlichen Subtraktion, dazu eine leichtere Fassung.“
+- **Arbeitsblätter vorbereiten:** „Mach mir ein Arbeitsblatt zu Tieren im Wald, 3. Klasse, dazu eine leichtere Fassung.“ Das geht in allen Fächern, von Deutsch über Mathe bis Englisch.
 
 ## So geht es los
 
